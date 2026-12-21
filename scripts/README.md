@@ -1,5 +1,8 @@
 # Scripts BIBI
 
+Pour distinguer les etapes de construction des essais et des analyses :
+[provenance de la base finale](PROVENANCE_BIDS.md).
+
 Rangement des scripts du projet. Le dossier `Data` n'a pas ete modifie.
 
 Les chemins vers les donnees locales sont relatifs au projet. Depuis un

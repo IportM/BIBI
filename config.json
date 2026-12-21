@@ -1,0 +1,67 @@
+{
+  "descriptions": [
+    {
+      "datatype": "anat",
+      "suffix": "T1w",
+      "criteria": {
+        "ProtocolName": "*t1*"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "T2w",
+      "criteria": {
+        "ProtocolName": "*t2_*" 
+      }
+    },
+    {
+      "datatype": "dwi",
+      "suffix": "dwi",
+      "criteria": {
+        "ProtocolName": "*dti*"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "T2starw",
+      "custom_entities": "echo-1",
+      "criteria": {
+        "ProtocolName": "*t2star*",
+        "EchoNumber": 1
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "T2starw",
+      "custom_entities": "echo-2",
+      "criteria": {
+        "ProtocolName": "*t2star*",
+        "EchoNumber": 2
+      }
+    },
+    {
+      "datatype": "func",
+      "suffix": "bold",
+      "custom_entities": "task-rest",
+      "criteria": {
+        "ProtocolName": "*repos*"
+      },
+      "sidecar_changes": {
+        "TaskName": "rest",
+        "RepetitionTime": 2.0
+      }
+    },
+    {
+      "datatype": "func",
+      "suffix": "bold",
+      "custom_entities": "task-run",
+      "criteria": {
+        "ProtocolName": "*run*"
+      },
+      "sidecar_changes": {
+        "TaskName": "run",
+        "RepetitionTime": 2.0000
+      }
+    }
+  ]
+}
